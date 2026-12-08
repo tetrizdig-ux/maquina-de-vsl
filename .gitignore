@@ -1,0 +1,19 @@
+.env
+node_modules/
+.DS_Store
+midia/
+out/
+editor/out/
+editor/public/vsl/
+tsconfig.tsbuildinfo
+# o que é da pessoa fica só no computador dela: a marca e as VSLs (o exemplo vai junto)
+/marca.md
+vsl/*
+!vsl/exemplo/
+editor/src/vsl/*
+!editor/src/vsl/exemplo/
+!editor/src/vsl/index.ts
+# skills de terceiros instaladas pelo /comecar
+.claude/skills/remotion-*/
+.agents/
+skills-lock.json

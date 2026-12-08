@@ -1,0 +1,13 @@
+[
+  { "id": "a1", "de": 0.0, "ate": 8.7, "foto": "base/fotos/p40.jpg" },
+  { "id": "a2", "de": 10.5, "ate": 22.1, "foto": "base/fotos/p33.jpg" },
+  { "id": "a3", "de": 29.9, "ate": 41.8, "foto": "base/fotos/p21.jpg" },
+  { "id": "a4", "de": 49.6, "ate": 59.7, "foto": "base/fotos/p25.5.jpg" },
+  { "id": "a5", "de": 59.7, "ate": 72.3, "foto": "base/fotos/p16.jpg" },
+  { "id": "a6", "de": 99.3, "ate": 110.6, "foto": "base/fotos/p11.jpg" },
+  { "id": "a7", "de": 126.0, "ate": 139.3, "foto": "base/fotos/p47.jpg" },
+  { "id": "a8", "de": 249.2, "ate": 263.7, "foto": "base/fotos/p55.jpg" },
+  { "id": "a8b", "de": 263.7, "ate": 267.2, "foto": "base/fotos/p55.jpg" },
+  { "id": "a9", "de": 267.5, "ate": 281.6, "foto": "base/fotos/p7.jpg" },
+  { "id": "a10", "de": 288.2, "ate": 299.1, "foto": "base/fotos/p60.5.jpg" }
+]

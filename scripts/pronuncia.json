@@ -1,0 +1,5 @@
+{
+  "_": "Como o ElevenLabs deve FALAR cada palavra. O roteiro fica escrito certo; o script troca antes de gerar e destroca na legenda (palavras.json). A forma falada não pode ter espaço (use hífen). Palavra torta na voz? Adiciona aqui e gera de novo.",
+  "IA": "i-á",
+  "API": "a-pê-í"
+}
